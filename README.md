@@ -5,10 +5,9 @@ Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA,
 
 ## Binôme
 
-| Nom | Compte GitHub | Rôle au TP1 |
+| Nom | Compte GitHub | Rôle |
 |---|---|---|
-| Yassmine ZARHOUNI | @yassminezarhouni | pilote |
-
+| Yassmine ZARHOUNI | @yassminezarhouni | pilote et relectrice (travail en solo) |
 
 ## Installer le projet
 
